@@ -1147,7 +1147,7 @@ registry.registerPath({
               .optional()
               .openapi({ example: 'Improved instructions for signal analysis.' }),
             authorType: z.enum(authorTypeValues).openapi({ example: 'human' }),
-            authorName: z.string().min(1).openapi({ example: 'dorian' }),
+            authorName: z.string().min(1).openapi({ example: 'dalton' }),
           }),
         },
       },

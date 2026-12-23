@@ -273,7 +273,7 @@ cat .template.json 2>/dev/null
 
 If exists, parse to extract:
 
-- `template.repository` (e.g., "doriancollier/dorkian-next-stack")
+- `template.repository` (e.g., "your-org/your-template")
 - `template.version` (e.g., "v0.2.0-alpha.8")
 - `template.commit` (SHA of current version)
 - `userAdditions[]` (user-created files to preserve)

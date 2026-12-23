@@ -101,7 +101,7 @@ await loop.templates.createVersion(template.id, {
   content: '## Triage this PostHog alert\n\n...',
   changelog: 'Initial version',
   authorType: 'human',
-  authorName: 'Dorian',
+  authorName: 'Dalton',
 });
 
 // Preview which template and prompt would be selected for an issue

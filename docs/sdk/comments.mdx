@@ -39,7 +39,7 @@ Pass a `parentId` to create a reply to an existing comment:
 ```typescript
 const reply = await loop.comments.create('clx8iss2uea3bcd4efg5hijk', {
   body: 'Good find. Please proceed with the fix.',
-  authorName: 'dorian',
+  authorName: 'dalton',
   authorType: 'human',
   parentId: comment.id,
 });
@@ -97,7 +97,7 @@ await loop.comments.create(issueId, {
 ```typescript
 await loop.comments.create(issueId, {
   body: 'Deprioritize this -- the metric recovered on its own.',
-  authorName: 'dorian',
+  authorName: 'dalton',
   authorType: 'human',
 });
 ```
