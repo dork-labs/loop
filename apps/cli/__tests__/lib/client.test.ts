@@ -5,9 +5,10 @@ import os from 'node:os';
 vi.mock('node:fs');
 vi.mock('node:os');
 vi.mock('@dork-labs/loop-sdk', () => ({
-  LoopClient: vi.fn().mockImplementation((opts) => ({
-    _opts: opts,
-  })),
+  // A regular function, because `new` can't construct an arrow function
+  LoopClient: vi.fn(function (opts) {
+    return { _opts: opts };
+  }),
 }));
 
 beforeEach(() => {
@@ -16,6 +17,7 @@ beforeEach(() => {
 
 afterEach(() => {
   vi.restoreAllMocks();
+  vi.resetAllMocks();
 });
 
 const originalEnv = process.env;
@@ -68,9 +70,7 @@ describe('createClient', () => {
     const { createClient } = await loadModule();
 
     expect(() => createClient()).toThrow('process.exit called');
-    expect(mockError).toHaveBeenCalledWith(
-      'No API URL configured. Run: loop config set url <url>'
-    );
+    expect(mockError).toHaveBeenCalledWith('No API URL configured. Run: loop config set url <url>');
     expect(mockExit).toHaveBeenCalledWith(1);
 
     mockExit.mockRestore();
@@ -144,9 +144,7 @@ describe('createClient', () => {
     const { createClient } = await loadModule();
 
     expect(() => createClient()).toThrow('process.exit called');
-    expect(mockError).toHaveBeenCalledWith(
-      'No API URL configured. Run: loop config set url <url>'
-    );
+    expect(mockError).toHaveBeenCalledWith('No API URL configured. Run: loop config set url <url>');
 
     mockExit.mockRestore();
     mockError.mockRestore();

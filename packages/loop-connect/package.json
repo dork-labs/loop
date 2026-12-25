@@ -40,6 +40,6 @@
     "@types/node": "^20",
     "tsup": "latest",
     "typescript": "^5",
-    "vitest": "^3.2"
+    "vitest": "^4.1.12"
   }
 }
