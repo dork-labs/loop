@@ -42,6 +42,6 @@
     "prettier-plugin-tailwindcss": "^0.7.2",
     "turbo": "^2.8.7",
     "typescript-eslint": "^8.55.0",
-    "vitest": "^3.2.4"
+    "vitest": "^4.1.12"
   }
 }

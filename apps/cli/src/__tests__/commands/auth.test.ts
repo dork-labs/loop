@@ -22,7 +22,10 @@ vi.mock('nanospinner', () => ({
 // Mock @dork-labs/loop-sdk
 const mockDashboard = { stats: vi.fn() };
 vi.mock('@dork-labs/loop-sdk', () => ({
-  LoopClient: vi.fn(() => ({ dashboard: mockDashboard })),
+  // A regular function, because `new` can't construct an arrow function
+  LoopClient: vi.fn(function () {
+    return { dashboard: mockDashboard };
+  }),
 }));
 
 // Mock @inquirer/prompts (dynamic import)

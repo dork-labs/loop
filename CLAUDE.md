@@ -29,7 +29,7 @@ loop/
 ├── research/             # Research artifacts
 ├── specs/                # Feature specs with manifest.json for chronological ordering
 ├── turbo.json
-├── vitest.workspace.ts
+├── vitest.config.ts
 └── package.json          # Root workspace config
 ```
 
@@ -205,7 +205,7 @@ The App requires the following environment variables (see `apps/app/.env.example
 
 ## Testing
 
-Tests use Vitest. The `vitest.workspace.ts` at the repo root configures test projects for `apps/api` and `apps/app`.
+Tests use Vitest. The `vitest.config.ts` at the repo root configures test projects for `apps/api` and `apps/app`.
 
 Tests live alongside source in `__tests__/` directories within each app.
 
