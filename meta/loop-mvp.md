@@ -296,7 +296,7 @@ Comment {
   id:              UUID
   body:            Text            // Markdown
   issueId:         UUID
-  authorName:      String          // "Dorian", "DorkOS Agent", etc.
+  authorName:      String          // "Dalton", "DorkOS Agent", etc.
   authorType:      human | agent
   parentId:        UUID?           // Threaded replies
   createdAt:       DateTime

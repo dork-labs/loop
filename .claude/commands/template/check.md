@@ -27,7 +27,7 @@ cat .template.json 2>/dev/null
 
 If the file exists, parse JSON to extract:
 
-- `template.repository` (e.g., "doriancollier/dorkian-next-stack")
+- `template.repository` (e.g., "your-org/your-template")
 - `template.version` (e.g., "v0.2.0-alpha.8")
 - `template.lastUpdated` (optional)
 

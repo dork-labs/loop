@@ -2845,7 +2845,7 @@
                   "authorName": {
                     "type": "string",
                     "minLength": 1,
-                    "example": "dorian"
+                    "example": "dalton"
                   }
                 },
                 "required": ["content", "authorType", "authorName"]
